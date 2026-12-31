@@ -222,6 +222,7 @@
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Aryan-Wrks/leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/Aryan-Wrks/leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/Aryan-Wrks/leetcode-solutions/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/Aryan-Wrks/leetcode-solutions/tree/master/0189-rotate-array) |
@@ -282,4 +283,12 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Aryan-Wrks/leetcode-solutions/tree/master/0069-sqrtx) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Aryan-Wrks/leetcode-solutions/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Aryan-Wrks/leetcode-solutions/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
