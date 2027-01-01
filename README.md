@@ -157,6 +157,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Aryan-Wrks/leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
+| [0022-generate-parentheses](https://github.com/Aryan-Wrks/leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/Aryan-Wrks/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/Aryan-Wrks/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0410-split-array-largest-sum](https://github.com/Aryan-Wrks/leetcode-solutions/tree/master/0410-split-array-largest-sum) |
@@ -245,6 +246,7 @@
 | [0005-longest-palindromic-substring](https://github.com/Aryan-Wrks/leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/Aryan-Wrks/leetcode-solutions/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/Aryan-Wrks/leetcode-solutions/tree/master/0013-roman-to-integer) |
+| [0022-generate-parentheses](https://github.com/Aryan-Wrks/leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/Aryan-Wrks/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Aryan-Wrks/leetcode-solutions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Aryan-Wrks/leetcode-solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -257,6 +259,7 @@
 ## Bracket Sequences
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/Aryan-Wrks/leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/Aryan-Wrks/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Aryan-Wrks/leetcode-solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Manacher
@@ -293,4 +296,8 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/Aryan-Wrks/leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/Aryan-Wrks/leetcode-solutions/tree/master/0050-powx-n) |
+## Backtracking
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/Aryan-Wrks/leetcode-solutions/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
