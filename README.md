@@ -224,6 +224,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/Aryan-Wrks/leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/Aryan-Wrks/leetcode-solutions/tree/master/0013-roman-to-integer) |
+| [0050-powx-n](https://github.com/Aryan-Wrks/leetcode-solutions/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/Aryan-Wrks/leetcode-solutions/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/Aryan-Wrks/leetcode-solutions/tree/master/0189-rotate-array) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Aryan-Wrks/leetcode-solutions/tree/master/1248-count-number-of-nice-subarrays) |
@@ -291,4 +292,5 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Aryan-Wrks/leetcode-solutions/tree/master/0002-add-two-numbers) |
+| [0050-powx-n](https://github.com/Aryan-Wrks/leetcode-solutions/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
